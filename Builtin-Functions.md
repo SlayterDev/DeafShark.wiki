@@ -4,4 +4,4 @@ Prints an expression to the console. You can use the `+` operator to concatenate
 **Examples**
 
     print("Hello, World")
-    print("The meaning of life is: " + 42 + "\n")
+    print("The meaning of life is: " + 42)
