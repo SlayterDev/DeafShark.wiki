@@ -11,4 +11,29 @@ Variables can either be constant or not. Once a constant variable is defined, it
     var myString = "Hello, World"
 
 **Types**
-When declaring a variable, the compiler will automatically try to determine the type if a value is supplied.
+
+When declaring a variable, the compiler will automatically try to determine the type if a value is supplied. However, if a value is not supplied, or the programmer wishes to explicitly declare a type, this may be done using the `as` keyword.
+
+**Example**
+    var helpLabel as String
+
+### Functions
+Functions are blocks of code that may take a number of arguments and be performed any number of times. Functions may be declared in the following way:
+
+    func functionName(argument as Type) -> returnType {
+        body...
+    }
+
+**Example**
+
+    func add(x as Int, y as Int) -> Int {
+        return x + y
+    }
+
+If a return type is not specified in the function definition, the fuction will return nothing.
+
+To call a function, simply use the name of the function followed by parentheses containing any arguments that may be passed.
+
+**Example**
+
+    print("Hello, World")
