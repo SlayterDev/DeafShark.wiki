@@ -15,6 +15,7 @@ Variables can either be constant or not. Once a constant variable is defined, it
 When declaring a variable, the compiler will automatically try to determine the type if a value is supplied. However, if a value is not supplied, or the programmer wishes to explicitly declare a type, this may be done using the `as` keyword.
 
 **Example**
+
     var helpLabel as String
 
 ### Functions
