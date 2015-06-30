@@ -1,5 +1,4 @@
-**Print**
-
+#### Print
 Prints an expression to the console. You can use the `+` operator to concatenate items together.
 
 **Examples**
