@@ -38,3 +38,13 @@ To call a function, simply use the name of the function followed by parentheses 
 **Example**
 
     print("Hello, World")
+
+### Arrays
+Arrays are collections of similarly typed elements declared inside square brackets. At this time, arrays are of a constant size.
+
+**Example**
+
+    var myArray = [1, 2, 3, 4]
+    var names = ["Larry", "Curly", "Moe"]
+
+    print(myArray[0])
