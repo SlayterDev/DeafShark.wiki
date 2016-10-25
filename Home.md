@@ -7,8 +7,10 @@ Variables can either be constant or not. Once a constant variable is defined, it
 
 **Example**
 
-    var myInt = 42
-    var myString = "Hello, World"
+```swift
+var myInt = 42
+var myString = "Hello, World"
+```
 
 **Types**
 
@@ -16,20 +18,26 @@ When declaring a variable, the compiler will automatically try to determine the 
 
 **Example**
 
-    var helpLabel as String
+```swift
+var helpLabel as String
+```
 
 ### Functions
 Functions are blocks of code that may take a number of arguments and be performed any number of times. Functions may be declared in the following way:
 
-    func functionName(argument as Type) -> returnType {
-        body...
-    }
+```swift
+func functionName(argument as Type) -> returnType {
+    body...
+}
+```
 
 **Example**
 
-    func add(x as Int, y as Int) -> Int {
-        return x + y
-    }
+```swift
+func add(x as Int, y as Int) -> Int {
+    return x + y
+}
+```
 
 If a return type is not specified in the function definition, the fuction will return nothing.
 
@@ -37,14 +45,18 @@ To call a function, simply use the name of the function followed by parentheses 
 
 **Example**
 
-    print("Hello, World")
+```swift
+print("Hello, World")
+```
 
 ### Arrays
 Arrays are collections of similarly typed elements declared inside square brackets. At this time, arrays are of a constant size.
 
 **Example**
 
-    var myArray = [1, 2, 3, 4]
-    var names = ["Larry", "Curly", "Moe"]
+```swift
+var myArray = [1, 2, 3, 4]
+var names = ["Larry", "Curly", "Moe"]
 
-    print(myArray[0])
+print(myArray[0])
+```
